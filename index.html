@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO básico -->
+  <title>UniQ Dental Studio — Implantes Dentários em Votuporanga | Dr. Rodrigo</title>
+  <meta name="description" content="Clínica odontológica em Votuporanga especializada em implantes, reabilitação oral, lentes de contato e estética dental. Avaliação gratuita com tomografia 3D." />
+  <meta name="keywords" content="dentista votuporanga, implante dentário votuporanga, clínica odontológica votuporanga, lentes de contato dental, prótese dentária, reabilitação oral" />
+  <meta name="author" content="UniQ Dental Studio" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://www.uniqdentalstudio.com.br/" />
+
+  <!-- Geo tags (SEO local) -->
+  <meta name="geo.region" content="BR-SP" />
+  <meta name="geo.placename" content="Votuporanga" />
+  <meta name="geo.position" content="{{LATITUDE}};{{LONGITUDE}}" />
+  <meta name="ICBM" content="{{LATITUDE}}, {{LONGITUDE}}" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://www.uniqdentalstudio.com.br/" />
+  <meta property="og:title" content="UniQ Dental Studio — Implantes Dentários em Votuporanga" />
+  <meta property="og:description" content="Clínica especializada em implantes e reabilitação oral em Votuporanga. Avaliação gratuita com tomografia 3D." />
+  <meta property="og:image" content="https://www.uniqdentalstudio.com.br/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:site_name" content="UniQ Dental Studio" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="UniQ Dental Studio — Implantes em Votuporanga" />
+  <meta name="twitter:description" content="Clínica especializada em implantes e reabilitação oral em Votuporanga. Avaliação gratuita." />
+  <meta name="twitter:image" content="https://www.uniqdentalstudio.com.br/assets/og-image.png" />
+
+  <meta name="theme-color" content="#0A1F44" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo-uniq-circular-azul.png" />
+  <link rel="apple-touch-icon" href="assets/logo-uniq-circular-azul.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Google Tag Manager (placeholder) -->
+  <!-- <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','{{GTM_ID}}');</script> -->
+
+  <!-- Schema 1: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://www.uniqdentalstudio.com.br/#organization",
+    "name": "UniQ Dental Studio",
+    "alternateName": "UniQ Odontologia",
+    "url": "https://www.uniqdentalstudio.com.br/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.uniqdentalstudio.com.br/assets/logo-uniq-circular-azul.png",
+      "width": 512,
+      "height": 512
+    },
+    "image": "https://www.uniqdentalstudio.com.br/assets/og-image.png",
+    "description": "Clínica odontológica em Votuporanga especializada em implantes dentários e reabilitação oral.",
+    "telephone": "+55-{{TELEFONE_INTERNACIONAL}}",
+    "email": "{{EMAIL_CLINICA}}",
+    "sameAs": ["{{LINK_INSTAGRAM}}", "{{LINK_FACEBOOK}}", "{{LINK_GOOGLE_BUSINESS}}"]
+  }
+  </script>
+
+  <!-- Schema 2: Dentist + LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["Dentist", "LocalBusiness", "MedicalBusiness"],
+    "@id": "https://www.uniqdentalstudio.com.br/#dentist",
+    "name": "UniQ Dental Studio",
+    "image": "https://www.uniqdentalstudio.com.br/assets/og-image.png",
+    "logo": "https://www.uniqdentalstudio.com.br/assets/logo-uniq-circular-azul.png",
+    "url": "https://www.uniqdentalstudio.com.br/",
+    "telephone": "+55-{{TELEFONE_INTERNACIONAL}}",
+    "priceRange": "$$-$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "{{ENDERECO_RUA}}",
+      "addressLocality": "Votuporanga",
+      "addressRegion": "SP",
+      "postalCode": "{{CEP}}",
+      "addressCountry": "BR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "{{LATITUDE}}",
+      "longitude": "{{LONGITUDE}}"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Votuporanga" },
+      { "@type": "City", "name": "Cardoso" },
+      { "@type": "City", "name": "Pontes Gestal" },
+      { "@type": "City", "name": "Américo de Campos" }
+    ],
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "19:00"
+    }],
+    "medicalSpecialty": ["Implantodontia", "Reabilitação Oral", "Odontologia Estética", "Ortodontia"],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Serviços Odontológicos",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Implante Dentário" } },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Protocolo / Reabilitação Oral" } },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Lentes de Contato Dental" } },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Prótese Dentária" } },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Ortodontia" } },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Clareamento Dental" } },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Limpeza e Prevenção" } },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Tratamento de Canal" } },
+        { "@type": "Offer", "itemOffered": { "@type": "MedicalProcedure", "name": "Restauração Dentária" } }
+      ]
+    }
+  }
+  </script>
+
+  <!-- Schema 3: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Dói muito o procedimento de implante?", "acceptedAnswer": { "@type": "Answer", "text": "O procedimento é feito com anestesia local. Durante a cirurgia, você não sente dor. No pós-operatório, o desconforto é leve, controlado com medicação comum, e dura poucos dias." } },
+      { "@type": "Question", "name": "Vou ficar sem dente durante o tratamento?", "acceptedAnswer": { "@type": "Answer", "text": "Em muitos casos, é possível sair da clínica com prótese provisória no mesmo dia. Cada caso é avaliado individualmente." } },
+      { "@type": "Question", "name": "E se o implante rejeitar?", "acceptedAnswer": { "@type": "Answer", "text": "Implantes modernos têm alta taxa de sucesso quando feitos com planejamento adequado. Com tomografia 3D e fluxo digital, conseguimos prever possíveis complicações antes da cirurgia." } },
+      { "@type": "Question", "name": "Posso fazer mesmo com diabetes, pressão alta ou idade avançada?", "acceptedAnswer": { "@type": "Answer", "text": "Na maioria dos casos, sim. Doenças controladas geralmente não impedem o implante. A avaliação inicial vai dizer com clareza se você pode fazer e quais cuidados serão necessários." } },
+      { "@type": "Question", "name": "Quanto custa um implante dentário? Tem parcelamento?", "acceptedAnswer": { "@type": "Answer", "text": "O valor depende do número de implantes e do tipo de prótese. Parcelamento em até 15x no cartão e até 30x no boleto." } },
+      { "@type": "Question", "name": "Quanto tempo leva o tratamento completo?", "acceptedAnswer": { "@type": "Answer", "text": "A cirurgia é feita em poucas sessões. A prótese definitiva é instalada após o período de cicatrização do implante no osso. Durante todo esse tempo, você fica com a prótese provisória." } }
+    ]
+  }
+  </script>
+</head>
+
+<body id="top">
+
+  <!-- ====================== NAVBAR ====================== -->
+  <header class="navbar" role="banner">
+    <div class="container">
+      <a href="#top" class="nav-logo" aria-label="UniQ Dental Studio — início">
+        <img src="assets/logo-uniq-dourado-clean.png" alt="UniQ Dental Studio" width="645" height="299" />
+      </a>
+      <nav class="nav-menu" aria-label="Menu principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#como-funciona">Como Funciona</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a href="{{LINK_CTA_NAVBAR}}" class="nav-cta" data-cta="navbar">Agendar Avaliação</a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ====================== BLOCO 1 — HERO ====================== -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-decoration" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-content reveal">
+        <span class="eyebrow">UniQ Dental Studio · Votuporanga (SP)</span>
+        <h1 id="hero-title">
+          Implantes Dentários e
+          <span class="dourado">Reabilitação Oral</span>
+          em Votuporanga
+        </h1>
+        <p class="hero-subtitle">
+          Devolvemos mais que dentes. Devolvemos o sorriso e autoestima.
+        </p>
+        <p class="hero-description">Mais de 10 anos de especialidade em implantodontia e Reabilitação Oral. Sua primeira avaliação é gratuita e você sai dela com um plano de tratamento claro, sem surpresa.</p>
+        <a href="{{LINK_CTA_HERO}}" class="btn btn-cta-primary" data-cta="hero">
+          Agendar Avaliação Gratuita
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <ul class="hero-badges" aria-label="Selos de credibilidade">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            +10 anos de especialidade
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Tomografia 3D inclusa
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Fluxo digital completo
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Atendimento humanizado
+          </li>
+        </ul>
+      </div>
+      <div class="hero-visual reveal">
+        <img src="assets/dr-rodrigo-hero.png" alt="Dr. Rodrigo, especialista em implantodontia em Votuporanga, UniQ Dental Studio" width="480" height="600" fetchpriority="high" />
+        <div class="hero-badge-float">
+          <div class="badge-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 15.09 8.26 22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <div>
+            <strong>Dr. Rodrigo</strong>
+            <span>Especialista em Implantodontia</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== BLOCO 6 — SERVIÇOS ====================== -->
+  <section class="servicos bg-cinza" id="servicos" aria-labelledby="servicos-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Atendimento completo</span>
+        <h2 id="servicos-title">Atendimento odontológico completo em Votuporanga.</h2>
+        <p>Da limpeza ao protocolo, a UniQ cuida da sua boca em todas as fases com a mesma atenção, tecnologia e cuidado.</p>
+      </div>
+
+      <div class="servicos-grid reveal-stagger">
+        <article class="servico-card">
+          <div class="servico-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"/></svg>
+          </div>
+          <h4>Implantes Dentários</h4>
+          <p>Substituição de dentes perdidos com raízes de titânio. Estética e função de dente natural.</p>
+          <a href="{{LINK_CTA_SERVICO_IMPLANTES}}" class="servico-link" data-cta="servico-implantes">
+            Saber mais
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="servico-card">
+          <div class="servico-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          </div>
+          <h4>Protocolo e Reabilitação</h4>
+          <p>Prótese fixa sobre implantes para quem usa dentadura. Volte a sorrir com segurança.</p>
+          <a href="{{LINK_CTA_SERVICO_PROTOCOLO}}" class="servico-link" data-cta="servico-protocolo">
+            Saber mais
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="servico-card">
+          <div class="servico-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3Z"/></svg>
+          </div>
+          <h4>Lentes de Contato Dental</h4>
+          <p>Lâminas ultrafinas para um sorriso harmônico, branco e alinhado.</p>
+          <a href="{{LINK_CTA_SERVICO_LENTES}}" class="servico-link" data-cta="servico-lentes">
+            Saber mais
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="servico-card">
+          <div class="servico-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          </div>
+          <h4>Prótese Dentária</h4>
+          <p>Próteses fixas ou removíveis personalizadas. Conforto e naturalidade.</p>
+          <a href="{{LINK_CTA_SERVICO_PROTESE}}" class="servico-link" data-cta="servico-protese">
+            Saber mais
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="servico-card">
+          <div class="servico-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </div>
+          <h4>Ortodontia / Alinhadores</h4>
+          <p>Alinhamento dentário com aparelhos modernos ou alinhadores transparentes.</p>
+          <a href="{{LINK_CTA_SERVICO_ORTO}}" class="servico-link" data-cta="servico-orto">
+            Saber mais
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="servico-card">
+          <div class="servico-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/></svg>
+          </div>
+          <h4>Clareamento Dental</h4>
+          <p>Clareamento profissional seguro, com resultado visível em poucas sessões.</p>
+          <a href="{{LINK_CTA_SERVICO_CLAREAMENTO}}" class="servico-link" data-cta="servico-clareamento">
+            Saber mais
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="servico-card">
+          <div class="servico-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69 5.91 8.5a5.94 5.94 0 0 0-1.74 4.24A6.27 6.27 0 0 0 12 19a6.27 6.27 0 0 0 7.83-6.26A5.94 5.94 0 0 0 18.09 8.5L12 2.69Z"/></svg>
+          </div>
+          <h4>Limpeza e Prevenção</h4>
+          <p>Profilaxia profissional para manter a saúde bucal em dia.</p>
+          <a href="{{LINK_CTA_SERVICO_LIMPEZA}}" class="servico-link" data-cta="servico-limpeza">
+            Saber mais
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="servico-card">
+          <div class="servico-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h4>Tratamento de Canal</h4>
+          <p>Endodontia precisa, com mínimo desconforto e máximo cuidado.</p>
+          <a href="{{LINK_CTA_SERVICO_CANAL}}" class="servico-link" data-cta="servico-canal">
+            Saber mais
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="servico-card">
+          <div class="servico-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
+          </div>
+          <h4>Restaurações</h4>
+          <p>Restauração estética em resina ou cerâmica, com aparência natural.</p>
+          <a href="{{LINK_CTA_SERVICO_RESTAURACAO}}" class="servico-link" data-cta="servico-restauracao">
+            Saber mais
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+      </div>
+
+      <div class="btn-block-center reveal">
+        <a href="{{LINK_CTA_SERVICOS}}" class="btn btn-cta-primary" data-cta="servicos">
+          Agendar Consulta
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== BLOCO 3 — IDENTIFICAÇÃO ====================== -->
+  <section class="identificacao bg-creme" aria-labelledby="identificacao-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Você se reconhece?</span>
+        <h2 id="identificacao-title">As situações que ninguém comenta, mas todo paciente vive.</h2>
+        <p class="lead">
+          A maioria das pessoas que chega à UniQ convive com isso há anos. Vai empurrando, adiando, se acostumando. Até o dia em que o desconforto vira impedimento e o impedimento vira vergonha.
+        </p>
+      </div>
+
+      <ul class="lista-identificacao reveal-stagger">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>
+          Sua prótese ou dentadura solta na hora de falar, comer ou rir
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>
+          Você cobre a boca quando sorri ou aparece em foto
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>
+          Evita carne, maçã, pão crocante e alimentos que sempre amou
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>
+          Perdeu um ou mais dentes e o espaço vazio te incomoda
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>
+          Já pensou em fazer implante, mas o medo da cirurgia te paralisa
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>
+          Conhece alguém que fez implante e deu errado — e ficou com receio
+        </li>
+      </ul>
+
+      <p class="destaque-final reveal">
+        Se você marcou pelo menos uma. Esta página foi feita pra você.
+      </p>
+
+      <div class="btn-block-center reveal" style="margin-top: 16px;">
+        <a href="{{LINK_CTA_IDENTIFICACAO}}" class="btn btn-cta-primary" data-cta="identificacao">
+          Quero Resolver Isso
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== BLOCO 4 — CONSEQUÊNCIA ====================== -->
+  <section class="consequencia bg-dark" aria-labelledby="consequencia-title">
+    <div class="container">
+      <div class="reveal" style="text-align:center;">
+        <div class="consequencia-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <span class="eyebrow">A verdade sobre adiar</span>
+        <h2 id="consequencia-title" class="dourado">Cada mês adiado custa mais que dinheiro.</h2>
+        <p class="lead">
+          Quando um dente é perdido, o osso onde ele estava começa a desaparecer. Silenciosamente, mês após mês. Quanto mais tempo passa, menos osso sobra e menos osso significa tratamento mais complexo e mais caro.
+        </p>
+        <p class="lead">
+          O paciente que poderia ter resolvido com um procedimento simples acaba precisando de enxerto ósseo e cirurgias adicionais.
+        </p>
+
+        <blockquote class="consequencia-quote reveal">
+          Adiar não é neutro. É a decisão mais cara que você pode tomar.
+        </blockquote>
+
+        <a href="{{LINK_CTA_CONSEQUENCIA}}" class="btn btn-cta-primary" data-cta="consequencia">
+          Entender Meu Caso
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== BLOCO 5 — SOLUÇÃO ====================== -->
+  <section class="solucao" aria-labelledby="solucao-title">
+    <div class="container">
+      <div class="solucao-content reveal">
+        <span class="eyebrow">A solução</span>
+        <h2 id="solucao-title">A reabilitação que devolve o que você perdeu.</h2>
+        <p class="solucao-subtitle">Sem prótese móvel. Sem ajustes constantes. Sem desconforto.</p>
+
+        <div class="sub-bloco">
+          <h3>Para quem perdeu 1 ou poucos dentes</h3>
+          <p>O implante é uma raiz de titânio que se integra ao osso e recebe um dente novo por cima. Ele não cai, não solta, não precisa ser retirado. Funciona, parece e dura como um dente natural.</p>
+        </div>
+
+        <div class="sub-bloco">
+          <h3>Para quem usa dentadura ou prótese móvel</h3>
+          <p>A reabilitação com protocolo substitui a dentadura por uma prótese fixa, presa a implantes. Você nunca mais tira pra dormir, nunca mais tem medo de soltar no meio de uma conversa, nunca mais precisa de pasta adesiva. Volta a comer, falar e sorrir como antes.</p>
+        </div>
+
+        <a href="{{LINK_CTA_SOLUCAO}}" class="btn btn-cta-primary" data-cta="solucao">
+          Falar com a Clínica
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="solucao-visual reveal">
+        <div class="solucao-image-wrap">
+          <img src="assets/paciente-senior-confianca.png" alt="Paciente sênior sorrindo com confiança após reabilitação oral em Votuporanga" loading="lazy" width="380" height="475" />
+        </div>
+        <div class="solucao-result-card" style="width: 240px; height: 22px">
+          <span class="result-label" style="height: 22px; text-align: center">Resultado UniQ</span>
+          <ul class="result-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Não cai, não solta, não tira pra dormir
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Volta a comer, falar e sorrir sem hesitar
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              Dura décadas com cuidado adequado
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== BLOCO 2 — DIFERENCIAIS ====================== -->
+  <section class="diferenciais" id="diferenciais" aria-labelledby="diferenciais-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Por que a UniQ</span>
+        <h2 id="diferenciais-title">O que torna seu tratamento diferente, do início ao fim.</h2>
+      </div>
+
+      <div class="diferenciais-grid reveal-stagger">
+        <article class="diferencial-card">
+          <div class="diferencial-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg>
+          </div>
+          <h4>Tomografia 3D</h4>
+          <p>Diagnóstico preciso com imagem tridimensional. Você sabe exatamente o que precisa antes de qualquer procedimento.</p>
+        </article>
+
+        <article class="diferencial-card">
+          <div class="diferencial-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+          </div>
+          <h4>Fluxo Digital Completo</h4>
+          <p>Da avaliação à prótese: planejamento por software, modelagem digital, cirurgia guiada. Mais precisão, menos retrabalho.</p>
+        </article>
+
+        <article class="diferencial-card">
+          <div class="diferencial-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><path d="m8.21 13.89-1.21 7.11 5-3 5 3-1.21-7.12"/></svg>
+          </div>
+          <h4>+10 Anos de Especialidade</h4>
+          <p>Equipe especializada em implantodontia e reabilitação protética. Centenas de casos resolvidos com segurança.</p>
+        </article>
+
+        <article class="diferencial-card">
+          <div class="diferencial-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg>
+          </div>
+          <h4>Avaliação Gratuita</h4>
+          <p>Você vem, faz a tomografia, recebe o plano de tratamento e as condições. Sem custo, sem compromisso.</p>
+        </article>
+      </div>
+
+      <div class="btn-block-center reveal">
+        <a href="{{LINK_CTA_DIFERENCIAIS}}" class="btn btn-cta-secondary" data-cta="diferenciais">
+          Conhecer a UniQ
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== BLOCO 7 — COMO FUNCIONA ====================== -->
+  <section class="como-funciona" id="como-funciona" aria-labelledby="como-title">
+    <div class="container">
+      <div class="como-visual reveal">
+        <img src="assets/paciente-mulher-sorriso.png" alt="Mulher sorrindo naturalmente após tratamento odontológico na UniQ" loading="lazy" width="500" height="625" />
+      </div>
+      <div class="como-content reveal">
+        <span class="eyebrow">Como funciona</span>
+        <h2 id="como-title">Do primeiro contato ao seu sorriso novo, em 4 etapas claras.</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-num">01</span>
+            <div class="timeline-content">
+              <h4>Avaliação gratuita com tomografia 3D</h4>
+              <p>Você vem à clínica, faz o exame clínico e a tomografia. Sai com diagnóstico completo do que precisa ser feito.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-num">02</span>
+            <div class="timeline-content">
+              <h4>Plano de tratamento personalizado</h4>
+              <p>Apresentamos exatamente quais procedimentos serão feitos, quanto tempo leva e as condições de pagamento. Sem surpresa, sem letra miúda.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-num">03</span>
+            <div class="timeline-content">
+              <h4>Tratamento com tecnologia e segurança</h4>
+              <p>Procedimento conduzido com anestesia local, fluxo digital e tecnologia de ponta. Conforto e previsibilidade do começo ao fim.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-num">04</span>
+            <div class="timeline-content">
+              <h4>Acompanhamento pós-tratamento</h4>
+              <p>Continuamos acompanhando você no pós-tratamento. Seu sorriso novo é responsabilidade nossa por anos a fio.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div style="margin-top: 40px;">
+          <a href="{{LINK_CTA_COMO_FUNCIONA}}" class="btn btn-cta-primary" data-cta="como-funciona">
+            Começar Agora
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== BLOCO 8 — FAQ ====================== -->
+  <section class="faq bg-creme" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Dúvidas frequentes</span>
+        <h2 id="faq-title">As dúvidas que todo paciente tem antes de começar.</h2>
+      </div>
+
+      <div class="faq-container reveal">
+        <details class="faq-item">
+          <summary>
+            <span>Dói muito?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </summary>
+          <p>O procedimento é feito com anestesia local. Durante a cirurgia, você não sente dor. No pós-operatório, o desconforto é leve, controlado com medicação comum, e dura poucos dias.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Vou ficar sem dente durante o tratamento?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </summary>
+          <p>Em muitos casos, é possível sair da clínica com prótese provisória no mesmo dia. Cada caso é avaliado individualmente — você vai saber exatamente como será o seu na avaliação.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>E se o implante rejeitar?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </summary>
+          <p>Implantes modernos têm alta taxa de sucesso quando feitos com planejamento adequado. Com tomografia 3D e fluxo digital, conseguimos prever possíveis complicações antes da cirurgia.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Posso fazer mesmo com diabetes, pressão alta ou idade avançada?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </summary>
+          <p>Na maioria dos casos, sim. Doenças controladas geralmente não impedem o implante. A avaliação inicial vai dizer com clareza se você pode fazer e quais cuidados serão necessários.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Quanto custa? Tem parcelamento?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </summary>
+          <p>O valor depende do número de implantes e do tipo de prótese. Trabalhamos com parcelamento em até 15x no cartão e até 30x no boleto. Na avaliação, você recebe o orçamento exato e as condições.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span>Quanto tempo leva pra ficar pronto?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </summary>
+          <p>A cirurgia é feita em poucas sessões. A prótese definitiva é instalada após o período de cicatrização do implante no osso. Durante todo esse tempo, você fica com a prótese provisória.</p>
+        </details>
+      </div>
+
+      <div class="btn-block-center reveal">
+        <a href="{{LINK_CTA_FAQ}}" class="btn btn-cta-primary" data-cta="faq">
+          Tirar Dúvidas com a Clínica
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== BLOCO 9 — SOBRE ====================== -->
+  <section class="sobre" id="sobre" aria-labelledby="sobre-title">
+    <div class="container">
+      <div class="sobre-content reveal">
+        <span class="eyebrow">Sobre a clínica</span>
+        <h2 id="sobre-title">Conheça a UniQ Dental Studio.</h2>
+        <p>A UniQ Dental Studio nasceu com um propósito claro: ajudar pessoas a recuperarem o sorriso e o bem-estar. Mais que dentes, devolvemos o prazer de comer, de conversar, de aparecer em uma foto sem hesitar.</p>
+        <p>Localizada em Votuporanga, com mais de 10 anos de especialidade em implantodontia e reabilitação protética, a UniQ une tecnologia de ponta, fluxo digital, tomografia 3D, implantes premium a um atendimento humanizado, onde cada paciente é ouvido antes de qualquer tratamento.</p>
+        <p>Atendemos pacientes de Votuporanga e de toda a região, inclusive Cardoso, Pontes Gestal, Américo de Campos e cidades vizinhas.</p>
+      </div>
+
+      <aside class="card-dr reveal">
+        <div class="card-dr-img">
+          <img src="assets/dr-rodrigo-hero.png" alt="Dr. Rodrigo — Especialista em Implantodontia" loading="lazy" width="360" height="450" />
+        </div>
+        <div class="card-dr-info">
+          <h4>Dr. Rodrigo</h4>
+          <p class="cargo">CRO-SP 104.543 · RESPONSÁVEL TÉCNICO</p>
+          <p class="bio">Especialista em Implantodontia e Reabilitação Oral, com mais de 10 anos dedicados a transformar sorrisos.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ====================== BLOCO 10 — PROVA SOCIAL ====================== -->
+  <section class="prova bg-dark" aria-labelledby="prova-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Autoridade institucional</span>
+        <h2 id="prova-title">Por que a UniQ é a clínica certa pra você.</h2>
+      </div>
+
+      <div class="numeros-grid reveal-stagger">
+        <div class="num-card">
+          <span class="num-grande">+10</span>
+          <p>anos de especialidade em implantodontia</p>
+        </div>
+        <div class="num-card">
+          <span class="num-grande">centenas</span>
+          <p>de sorrisos reabilitados em Votuporanga e região</p>
+        </div>
+        <div class="num-card">
+          <span class="num-grande">100%</span>
+          <p>dos casos com plano de tratamento por escrito antes de começar</p>
+        </div>
+      </div>
+
+      <div class="card-garantia reveal">
+        <h3>O que você leva da avaliação:</h3>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Diagnóstico completo do seu caso
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Plano de tratamento personalizado por escrito
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Tempo estimado de tratamento
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Orçamento exato com condições de pagamento
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Decisão de seguir ou não com a UniQ, sem custo e sem pressão
+          </li>
+        </ul>
+      </div>
+
+      <div class="selo-cro reveal">Dr. Rodrigo — Responsável Técnico — CRO-SP 104.543
+</div>
+    </div>
+  </section>
+
+  <!-- ====================== BLOCO 11.1 — CTA FINAL ====================== -->
+  <section class="cta-final" aria-labelledby="cta-final-title">
+    <div class="cta-final-inner reveal">
+      <span class="eyebrow" style="justify-content:center;">Sua avaliação na UniQ</span>
+      <h2 id="cta-final-title">Sua avaliação na UniQ é gratuita.</h2>
+      <p class="subtitle">E pode ser o início da mudança que você adia há anos.</p>
+
+      <p>Agende sua avaliação sem compromisso. Você vai sair da consulta sabendo:</p>
+
+      <ul class="lista-oferta">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          Exatamente quais procedimentos você precisa
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          Quanto tempo dura todo o tratamento
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          Quanto custa e como pode parcelar (até 15x no cartão e 30x no boleto)
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          Se a UniQ é o lugar certo pra você cuidar do seu sorriso
+        </li>
+      </ul>
+
+      <a href="{{LINK_CTA_FINAL}}" class="btn btn-cta-primary btn-grande" data-cta="final">
+        Agendar Minha Avaliação Gratuita
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <small>Atendimento de segunda a sexta · Resposta em até 1 hora no horário comercial</small>
+    </div>
+  </section>
+
+  <!-- ====================== BLOCO 11.2 — CONTATO + MAPA ====================== -->
+  <section class="contato" id="contato" aria-labelledby="contato-title">
+    <div class="container">
+      <div class="info-contato reveal">
+        <span class="eyebrow">Contato</span>
+        <h3 id="contato-title">UniQ Dental Studio</h3>
+
+        <div class="info-row">
+          <span class="info-row-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <div>
+            <strong>Endereço</strong>
+            <p>Rua Javari, 3445
+Votuporanga, SP </p>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <span class="info-row-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          </span>
+          <div>
+            <strong>WhatsApp</strong>
+            <p><a href="{{LINK_CTA_CONTATO}}" data-cta="contato-tel">(17) 98185-2979</a></p>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <span class="info-row-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </span>
+          <div>
+            <strong>Horário</strong>
+            <p>Segunda a sexta · das 08h às 19h</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mapa reveal">
+        <!-- Substituir por iframe real do Google Maps no go-live -->
+        <div class="mapa-placeholder" role="img" aria-label="Localização da UniQ Dental Studio em Votuporanga">
+          <div class="mapa-placeholder-content">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <strong>UniQ Dental Studio</strong>
+            <span>Votuporanga, SP — Brasil</span>
+          </div>
+        </div>
+        <!-- <iframe src="https://www.google.com/maps/embed?pb={{GOOGLE_MAPS_EMBED}}" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Localização UniQ Dental Studio"></iframe> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== BLOCO 12 — FOOTER ====================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <img src="assets/logo-uniq-dourado-clean.png" alt="UniQ Dental Studio" width="645" height="299" class="footer-logo" />
+          <p class="lema">Devolvemos mais que dentes. Devolvemos o prazer de sorrir.</p>
+          <small>CNPJ: 32.574.982/0001-11</small>
+          <small>Responsável Técnico: Dr. Rodrigo — CRO-SP 104.543</small>
+        </div>
+
+        <div class="footer-col">
+          <h5>Contato</h5>
+          <p>Rua Javari, 3445 -  Votuporanga/SP</p>
+          <p>(17) 98185-2979</p>
+          <p>Seg a Sex · 08h às 19h</p>
+          <p>
+</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Siga a UniQ</h5>
+          <p style="margin-bottom: 16px;">Acompanhe casos, novidades e dicas pra cuidar do seu sorriso.</p>
+          <div class="footer-social">
+            <a href="{{LINK_INSTAGRAM}}" aria-label="Instagram da UniQ Dental Studio" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37Z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="{{LINK_FACEBOOK}}" aria-label="Facebook da UniQ Dental Studio" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="{{LINK_GOOGLE_BUSINESS}}" aria-label="Perfil no Google Business" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M21.17 8H12v4h5.16a5 5 0 1 1-1.4-5.42"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 UniQ Dental Studio. Todos os direitos reservados.</p>
+        <p>Votuporanga (SP) · Brasil</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================== WHATSAPP FLOAT ====================== -->
+  <a href="{{LINK_CTA_FLUTUANTE}}"
+     class="whatsapp-float"
+     aria-label="Falar com a UniQ no WhatsApp"
+     data-cta="flutuante"
+     target="_blank"
+     rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+    </svg>
+    <span class="wa-tooltip">Fale com a UniQ</span>
+  </a>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
